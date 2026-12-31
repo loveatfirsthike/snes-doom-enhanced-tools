@@ -144,8 +144,8 @@ static HFONT mkfont(int pt, int weight)
 
 static void create(void)
 {
-    static const WCHAR *what[] = {L"All 22 levels of the 1995 cartridge, with:", L"pictures on floors and ceilings", L"Sharp View: twice the detail across",
-                                  L"circle strafing, cheats and level select", L"the BFG's and the plasma rifle's own sounds", L"many fixes"};
+    static const WCHAR *what[] = {L"All 22 levels of the 1995 cartridge, with:", L"textured floors and ceilings", L"Sharp View: twice the detail across",
+                                  L"circle strafing, cheats and level select", L"BFG & plasma rifle proper sfx", L"many fixes"};
     int i;
     font = mkfont(10, FW_NORMAL); bold = mkfont(12, FW_BOLD); big = mkfont(18, FW_BOLD);
     make(L"STATIC", TITLE, 0, 24, 16, 500, 36, 0, big);

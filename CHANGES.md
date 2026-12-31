@@ -6,7 +6,7 @@ The levels, monsters, weapons, damage and music are those of the original. This 
 
 | Change | Why | What it does |
 |---|---|---|
-| **Pictures on floors and ceilings** | The engine fills them with plain colours | 29 kinds of floor share 10 pictures, each in its own colours. *Floors* in the pause menu switches them off. They cost between 1 and 13 % of the speed, depending on the place |
+| **Textured floors and ceilings** | The engine fills them with plain colours | 29 kinds of floor share 10 pictures, each in its own colours. *Floors* in the pause menu switches them off. They cost between 1 and 13 % of the speed, depending on the place |
 | **Nukage, water, lava and blood flow** | The same pictures, moved a little with every frame | You can tell a pool from a floor at a glance |
 | **Sharp View** | The engine works out walls in full pixels, then halves that and draws every column two pixels wide | *Sharp View* in the pause menu draws all 216 columns. It is a good deal slower, so it starts switched off |
 | **The BFG has its own shot** | It fired the plasma rifle's ball | One large green ball, with a flash of its own when it hits |

@@ -2,11 +2,11 @@
 
 Tools that make an improved version of the 1995 Super Nintendo cartridge *Doom*, on your own PC:
 
-- **Pictures on floors and ceilings**, with flowing nukage, water, lava and blood
+- **Textured floors and ceilings**, with flowing nukage, water, lava and blood
 - **Sharp View**: twice the detail from left to right
 - **Circle strafing**: turn and strafe at the same time
 - **Cheats and a level select** for all 22 levels
-- The plasma rifle's and the BFG's own sounds, the BFG's own shot, and many fixes
+- **BFG & plasma rifle proper sfx**, the BFG's own shot, and many fixes
 
 Floors and Sharp View can be switched in the pause menu. Everything else plays as it did in 1995, on the same Super FX 2
 chip and the same *Reality Engine* by Randy Linden, who released its source as

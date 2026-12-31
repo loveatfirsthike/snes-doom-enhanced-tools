@@ -2,9 +2,8 @@ SNES DOOM ENHANCED BUILDER
 ==========================
 
 Makes an improved version of the 1995 Super Nintendo game "Doom" on your own PC, with all of its
-22 levels: pictures on floors and ceilings, Sharp View, circle strafing, cheats and level select,
-the BFG's and the plasma rifle's own sounds, and many fixes. The full list is in
-files\CHANGES.md.
+22 levels: textured floors and ceilings, Sharp View, circle strafing, cheats and level select,
+BFG & plasma rifle proper sfx, and many fixes. The full list is in files\CHANGES.md.
 
 No game is included. You need Windows 10 or 11 (64-bit), and:
 
