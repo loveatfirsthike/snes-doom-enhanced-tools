@@ -46,14 +46,6 @@ def switch(f, canvas, x, y, text):
 
 def art():
     f = dc.BigFont()
-    g, left, wide = f.g['E']                                    # there is no F: an E without its lowest bar
-    g = g.copy()
-    g[5:, 10:] = 0
-    g[7:, 7:] = 0
-    g[7:11, :7] = f.g['L'][0][3:7, :7]
-    g[11] = 0
-    g[11, 4:6] = 42
-    f.g['F'] = g, left, wide
     im, idx, _ = read_iff_rgb(os.path.join(ART, 'MainMenu'))
     cmap, old = list(im.cmap), dc.TOGGLE_OLD
     main = np.zeros((ROWS * 8, idx.shape[1]), int)

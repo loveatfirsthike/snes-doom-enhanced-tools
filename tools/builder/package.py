@@ -21,7 +21,7 @@ TOP = os.path.join(OUT, NAME)
 NO_LIB = {'test', 'idlelib', 'tkinter', 'turtledemo', 'ensurepip', 'site-packages', '__pycache__', 'venv', 'pydoc_data'}
 NO_DLL = ('_tkinter', 'tcl', 'tk', 'libtommath', 'python.cat', 'zlib1')
 PACKAGES = ('numpy', 'scipy', 'PIL')
-GAME = ('.wad', '.sfc', '.smc', '.pk3', '.lbm', '.png', '.jpg', '.rom', '.adf')         # never in tools/
+GAME = ('.wad', '.sfc', '.smc', '.pk3', '.lbm', '.png', '.jpg', '.rom', '.adf')         # never in tools/ (but our own splash_*.png)
 
 
 def icon(path):
@@ -63,7 +63,7 @@ def main():
 
     for t in ('doom1', 'doom2', 'heretic', 'amirun', 'builder'):
         copy(os.path.join(ROOT, 'tools', t), os.path.join(files, 'tools', t), lambda d, n: n.endswith('.exe'))
-    bad = [os.path.join(d, f) for d, _, fs in os.walk(os.path.join(files, 'tools')) for f in fs if f.lower().endswith(GAME)]
+    bad = [os.path.join(d, f) for d, _, fs in os.walk(os.path.join(files, 'tools')) for f in fs if f.lower().endswith(GAME) and not f.startswith('splash_')]
     if bad:
         raise SystemExit(f'this must not go out: {bad}')
     cc('gcc', '-O2', '-s', '-static', '-o', os.path.join(files, 'tools', 'amirun', 'amirun.exe'),

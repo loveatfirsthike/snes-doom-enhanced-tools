@@ -13,6 +13,8 @@ The levels, monsters, weapons, damage and music are those of the original. This 
 | **The Cyberdemon's rocket shows its nose** when it flies towards you | It was drawn from behind | You can see it coming |
 | **Barons of Hell fall down for good** | The engine's death table starts one picture too early, so the corpse was never shown | The corpse is shown, as the source's own comments intend |
 | **Pickups are one steady picture** | The blinking ones took up two or more | Room for the rest of this list. Health and armor bonuses pulse gently |
+| **Our own splash screen** ("Enhanced by Channel 3 Labs") in place of the Williams logo | To tell this version from the original | Sculptured Software, Williams, Randy Linden and id Software are credited on it |
+| **Cleaner menu letters**, touched up by hand | The new words are put together from the menu's own letters, and some brought a bit of their neighbour along | No stray dots in *Cheats*, *Floors* and *Sharp View* |
 
 ## What you hear
 

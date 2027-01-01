@@ -14,7 +14,7 @@ chip and the same *Reality Engine* by Randy Linden, who released its source as
 
 [CHANGES.md](CHANGES.md) lists every change and why it was made. [CREDITS.md](CREDITS.md) names the people this stands on.
 
-> **No game is included, and none will be.** There is no ROM, WAD, picture or sound in this repository, and please don't ask
+> **No game is included, and none will be.** There is no ROM, WAD, or picture or sound from a game in this repository, and please don't ask
 > for them in the issues.
 
 ## Just want to play? Use the Builder
@@ -49,7 +49,7 @@ py tools/doom1/build.py
 ```
 
 The ROM appears as `build/SNES Doom Enhanced.sfc`. With the files above it is the same every time:
-MD5 `6374c96ee3125c0a5dae7b669875e1f1`. `py tools/builder/package.py` makes the Builder's zip.
+MD5 `642c753664bbc4b9b1fdac141559804b`. `py tools/builder/package.py` makes the Builder's zip.
 
 DOOM-FX only builds with its original Amiga tools. `tools/amirun/amirun.c` runs them directly on Windows: a small 68000
 processor and the few AmigaDOS calls they need.

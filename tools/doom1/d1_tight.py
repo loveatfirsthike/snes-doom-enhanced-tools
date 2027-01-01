@@ -13,6 +13,7 @@ from scipy.optimize import linear_sum_assignment
 
 import d1
 import d1_ecl
+import doom2_splash
 
 END, HEAD = 0xFFFF, 6
 
@@ -68,6 +69,7 @@ def main():
         open(p, 'wb').write(t)
     print(f'blockmaps: {sum(n - len(t) for _, n, t in res)} bytes saved')
     d1_ecl.main()
+    doom2_splash.install(d1.FX, 'splash_doom.png')              # in place of the Williams logo
 
 
 if __name__ == '__main__':
